@@ -13,5 +13,5 @@
 
 Known firmware versions and notes about them
 
-* 1.06 - works (no major issues, except bug with receiving keystrokes from keypad in terminal not working)
+* 1.06 - works (no major issues, except bug with receiving keystrokes from keypad in terminal mode not working)
 
