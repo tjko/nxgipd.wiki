@@ -22,3 +22,6 @@ Known firmware versions and notes about them. Please share if you come across di
 NX-8
 * 1.06 - works (no major issues, except bug with receiving keystrokes from keypad in terminal mode not working)
 
+NX8V2 with NX-584
+* 2.00 - main functions work - not all keypad commands have been tested
+
