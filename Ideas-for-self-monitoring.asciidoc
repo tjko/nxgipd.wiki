@@ -23,6 +23,6 @@ The script ~/bin/sendMsg would be something like this:
 ----
 #!/bin/bash
 msg=$(cat)
-echo -e "To: 2125551234@vtext.com\nFrom: $1\n\n$msg" | msmtp -a $2 -t --logfile=/tmp/msmtp.log
+echo -e "To: 2125551212@vtext.com\nFrom: $1\n\n$msg" | msmtp -a $2 -t --logfile=/tmp/msmtp.log
 ----
 in order to send yourself a text, assuming you use Verizon for your mobile service.
