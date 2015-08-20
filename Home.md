@@ -11,17 +11,30 @@ that use the Networx NX-584 protocol
 This program should work on all NX-series Alarm panels (NX-4, NX-6, NX-8, NX-8E, ..)
 Below is list of panels that have been confirmed to work:
 
-* NX-8  (NX-8V2)
-* NX-8E (Using internal serial port, no need for NX-584)
+Panel Model|Firmware Version|Notes
+-----------|----------------|-----
+NX-8 V2|1.05|
+NX-8E|?|Using internal serial port, no need for NX-584
+
+Firmware version can usually be found on sticker on the alarm board itself. (If you know other wayt to find out the panel firmware version please share...)
 
 
-### Firmware Versions
+### NX-584 Firmware Versions
 
-Known firmware versions and notes about them. Please share if you come across different firmware versions. Firmware version gets logged when nxgipd starts, but also shows up as "Interface version" when running _nxcmd_ command.
+Known NX-584 interface firmware versions and notes about them (firmware version reported by nxgipd is the interface firmware version not the panel firmware version). Please share if you come across different firmware versions. Firmware version gets logged when nxgipd starts, but also shows up as "Interface version" when running _nxcmd_ command.
 
-NX-8
-* 1.06 - works (no major issues, except bug with receiving keystrokes from keypad in terminal mode not working)
+Firmware Version|Interface (NX-584/NX-8E)|Notes
+----------------|------------------------|-----
+1.06|NX-584|no major issues, except bug with receiving keystrokes from keypad in terminal mode not working
+2.00|NX-584|main functions work - not all keypad commands have been tested
 
-NX8V2 with NX-584
-* 2.00 - main functions work - not all keypad commands have been tested
+
+
+## How can I help?
+
+* Please contribute to the wiki if you have _nxgipd_ successfully working on a panel/firmware combination not listed here.
+
+* If you have access to newer NX-584 protocol specification than one from Apr 3, 2000. That could be helpful.
+
+* Fork _nxgipd_ and add your enhancements, and submit patches/pull requests...
 
