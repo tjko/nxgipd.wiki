@@ -14,7 +14,7 @@ Below is list of panels that have been confirmed to work:
 Panel Model|Firmware Version|Notes
 -----------|----------------|-----
 NX-8 V2|1.05|
-NX-8E|19.00|Using internal serial port, no need for NX-584
+NX-8E|19.0|Using internal serial port, no need for NX-584
 
 Firmware version can usually be found on sticker on the alarm board itself. (If you know other way to find out the alarm panel firmware version please share...)
 
@@ -27,7 +27,7 @@ Firmware Version|Interface (NX-584/NX-8E)|Notes
 ----------------|------------------------|-----
 1.06|NX-584|no major issues, except bug with receiving keystrokes from keypad in terminal mode not working
 2.00|NX-584|main functions work - not all keypad commands have been tested
-5.38|NX-8E|works ok (NX-8E firmware v19.00)
+5.38|NX-8E|works ok (NX-8E firmware v19.0)
 
 
 ## How can I help?
