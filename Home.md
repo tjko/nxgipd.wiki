@@ -13,6 +13,8 @@ Below is list of panels that have been confirmed to work:
 
 Panel Model|Firmware Version|Notes
 -----------|----------------|-----
+NX-4 V2|1.08|
+NX-6 V2|1.09
 NX-8 V2|1.05|
 NX-8E|19.0|Using internal serial port, no need for NX-584
 
@@ -21,7 +23,7 @@ Firmware version can usually be found on sticker on the alarm board itself. (If 
 
 ### NX-584 Firmware Versions
 
-Known NX-584 interface firmware versions and notes about them (firmware version reported by nxgipd is the interface firmware version not the panel firmware version). Please share if you come across different firmware versions. Firmware version gets logged when _nxgipd_ starts, but also shows up as "Firmware version" when running _nxcmd_ command.
+Known NX-584 interface firmware versions and notes about them (firmware version reported by nxgipd is the interface firmware version not the panel firmware version). Please share if you come across different firmware versions. Firmware version gets logged when _nxgipd_ starts, but also shows up as "Firmware version" when running _nxstat_ command.
 
 Firmware Version|Interface (NX-584/NX-8E)|Notes
 ----------------|------------------------|-----
