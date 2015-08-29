@@ -1,7 +1,7 @@
 # Welcome to the [nxgipd](https://github.com/tjko/nxgipd/) wiki!
 
-nxgipd is a monitoring daemon for UTC / GE Interlogix / Caddx alarm systems
-that use the Networx NX-584 protocol
+nxgipd is a monitoring daemon for Caddx / GE Security / UTC Interlogix NetworX series alarm systems
+that use the Networx NX-584 protocol.
 
 
 ## Tested Hardware
