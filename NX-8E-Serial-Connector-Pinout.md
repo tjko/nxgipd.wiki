@@ -8,17 +8,17 @@ WARNING! There is alternate pinout used on some PC motherboards (AT/EVEREX), rea
 
 ## NX-8E RS-232 pinouts
 
-|Signal Name|IDC connector pin|Direction|DB9 connector pin|Signal Name|
+|Signal Name|IDC connector pin| Direction |DB9 connector pin|Signal Name|
 |-----------------|-----------|---------|-----------------|-----------|
 |N/C|1||1|DCD (not used)|
 |N/C|2||6|DSR (not used)|
-|TX|3|NX--->PC|2|RX|
-|CTS|4|NX--->PC|7|RTS|
-|RX|5|NX<---PC|3|TX|
-|RTS|6|NX<---PC|8|CTS
+|TX|3|NX-->PC|2|RX|
+|CTS|4|NX-->PC|7|RTS|
+|RX|5|NX<--PC|3|TX|
+|RTS|6|NX<--PC|8|CTS
 |N/C|7||4|DTR (not used)|
 |N/C|8||9|RI (not used)|
-|GND|9|NX<-->PC|5|GND|
+|GND|9|NX<->PC|5|GND|
 |N/C|10||N/A|not used|
 
 
