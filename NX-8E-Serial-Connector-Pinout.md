@@ -1,14 +1,14 @@
 # NX-8E Serial (RS-232) Connector Pinout
 
 NX-8E serial connector is a 10 pin IDC male connector on the alarm panel circuit board.
-It is easiest usually to use an adapter cable to convert this to a standard DB9 RS-232 connector.
+It is easiest usually to use an adapter cable to convert this to a standard 9-pin (DE-9) RS-232 connector.
 
 Pinout on the connector uses the so called "DTK/INTEL" PC motherboard pinout. So ready-made adapter cables are rather easy to find. 
 WARNING! There is alternate pinout used on some PC motherboards (AT/EVEREX), ready made cables following this standard will not work, but are often easy to modify with little bit of soldering...
 
 ## NX-8E RS-232 pinouts
 
-|Signal Name|IDC connector pin| Direction |DB9 connector pin|Signal Name|
+|Signal Name|IDC connector pin| Direction |DE-9 connector pin|Signal Name|
 |-----------------|-----------|---------|-----------------|-----------|
 |N/C|1||1|DCD (not used)|
 |N/C|2||6|DSR (not used)|
@@ -23,4 +23,4 @@ WARNING! There is alternate pinout used on some PC motherboards (AT/EVEREX), rea
 
 
 ## Cabling notes
-When using standard motherboard ribbon cable with NX-8E, typically also a straight through serial cable (DB9 female to DB9 female) will be needed. Alternatively DB9 (female to female) gender changer can be handy if planning on connecting USB to Serial adapter.
+When using standard motherboard ribbon cable with NX-8E, typically also a straight through serial cable (DE-9 female to DE-9 female) will be needed. Alternatively DE-9 (female to female) gender changer can be handy if planning on connecting USB to Serial adapter.
