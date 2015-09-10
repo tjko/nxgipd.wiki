@@ -17,6 +17,7 @@ NX-4 V2|1.08|
 NX-6 V2|1.09
 NX-8 V2|1.05|
 NX-8E|19.0|Using internal serial port, no need for NX-584
+CS575|11.0 (?)|European panel (Aritech)
 
 Firmware version can usually be found on sticker on the alarm board itself. (If you know other way to find out the alarm panel firmware version please share...)
 
